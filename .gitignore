@@ -1,0 +1,6 @@
+.build/
+dist/
+.DS_Store
+# 署名に使う証明書の識別子（各自の環境のもの）
+.signing.local
+.claude/
